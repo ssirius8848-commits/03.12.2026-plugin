@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "NFT Gifts",
+  "description": "Коллекционные подарки для exteraGram",
+  "author": "ssirius8848-commits",
+  "homepage": "https://github.com/ssirius8848-commits/fake-nft",
+  "plugins": [
+    {
+      "id": "fake_nft_gifts",
+      "name": "NFT Gifts",
+      "description": "Коллекционные карточки подарков в чате",
+      "author": "ssirius8848-commits",
+      "version": "9.0.1",
+      "app_version": ">=13.1.1",
+      "sdk_version": ">=1.4.4.3",
+      "category": [
+        "chats",
+        "appearance",
+        "fun"
+      ],
+      "file": "fake_nft_gifts.plugin",
+      "sha256": "0e6799894ad5b15ea2db0ead4b2458ed488e1a4cd44948e4e074935d33bd4186",
+      "size": 401964
+    }
+  ]
+}
